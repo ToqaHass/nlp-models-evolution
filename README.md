@@ -1,6 +1,6 @@
 # NLP Models Evolution — From N‑grams to Transformers
 
-A clean, portfolio‑ready project that shows a progression in NLP modeling for sentiment analysis:
+Progression in NLP modeling for sentiment analysis:
 1) **Bigram Language Model** (classical baseline)  
 2) **Feedforward Neural Network** (bag‑of‑words)  
 3) **BERT Fine‑Tuning** (modern transformers, Hugging Face)
